@@ -1,0 +1,19 @@
+# 编译产物
+bin/
+codegen
+codegen.exe
+*.exe
+
+# 配置文件（含数据库密码）
+codegen.yaml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+sql/init_backup_*.sql
